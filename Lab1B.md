@@ -9,7 +9,7 @@ Generate the following NLP tasks for the following sentence manually.
 
 ![](https://github.com/kalyankilaru/CS5560-kalyan-LabSubmission/blob/master/Lab1B/Documentation/2Q.JPG)
 
-###TASK 2: 
+### TASK 2: 
 Create a NLP project for the following tasks using CoreNLPInput: Choose Dataset from the sheets
 
 The different NLP Tasks are: 
