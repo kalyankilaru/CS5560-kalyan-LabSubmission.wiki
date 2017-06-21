@@ -3,7 +3,8 @@
 ### TASK 1: Generate the output manually when the following Spark tasks are applied on the input text. Show your output in details.
 
 Input: 
-The dog saw John in the park 
+The dog saw John in the park.
+ 
 The little bear saw the fine fat trout in the rocky brook. 
 
 ### Map/FlatMap: 
