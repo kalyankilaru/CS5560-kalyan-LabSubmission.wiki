@@ -32,16 +32,11 @@ Doc#4: The little bear caught a fish in the rocky brook.
 
 ![](https://github.com/kalyankilaru/CS5560-kalyan-LabSubmission/blob/master/Lab3/Documentation/mapreduce1.jpeg)
 
-![](https://github.com/kalyankilaru/CS5560-kalyan-
-LabSubmission/blob/master/Lab3/Documentation/mapreduce1.jpeg)
-
-![](https://github.com/kalyankilaru/CS5560-kalyan-
-LabSubmission/blob/master/Lab3/Documentation/mapreduce2.jpeg)
+![](https://github.com/kalyankilaru/CS5560-kalyan-LabSubmission/blob/master/Lab3/Documentation/mapreduce2.jpeg)
 
 #### W2V mapreduce
 
-![](https://github.com/kalyankilaru/CS5560-kalyan-
-LabSubmission/blob/master/Lab3/Documentation/mapreduce3.jpeg)
+![](https://github.com/kalyankilaru/CS5560-kalyan-LabSubmission/blob/master/Lab3/Documentation/mapreduce3.jpeg)
 
 ### TASK 2: Write a simple spark program to read a dataset and find the W2V Synonyms for the Top TF-IDF Words
 
@@ -62,8 +57,10 @@ Step 2: Word to vector
 
 ![](https://github.com/kalyankilaru/CS5560-kalyan-LabSubmission/blob/master/Lab3/Documentation/pic7.PNG)
 
-### TASK 3 : 
-Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 2. Question Answering system should be able to enrich the questionsand answers based TF-IDF, W2V and N-Gram approaches. Use the diagram to guide you.
+### TASK 3: Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 2. Question Answering system should be able to enrich the questionsand answers based TF-IDF, W2V and N-Gram approaches. Use the diagram to guide you.
+
+#### Proces: 
+Here for the question answer system, we are making use of the extracted output from spark TF-TDF, N-gram approach. TF-IDF Use: TF is used to generate the term frquency words in the text. This information can be used for answering the general questions. TF-IDF can also be used for Topic Discovery.
 
 ![](https://github.com/kalyankilaru/CS5560-kalyan-LabSubmission/blob/master/Lab3/Documentation/qa1.PNG)
 
