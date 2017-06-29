@@ -1,7 +1,6 @@
 ## LAB3
 
-### TASK 1: 
-Generate the output (changes or transformations in the data) manually when the following tasks are applied on the input text. Show your output in details.
+### TASK 1: Generate the output (changes or transformations in the data) manually when the following tasks are applied on the input text. Show your output in details.
 
 #### Input:
 
@@ -31,6 +30,8 @@ Doc#4: The little bear caught a fish in the rocky brook.
 
 #### Map Reduce Diagrams
 
+![](https://github.com/kalyankilaru/CS5560-kalyan-LabSubmission/blob/master/Lab3/Documentation/mapreduce1.jpeg)
+
 ![](https://github.com/kalyankilaru/CS5560-kalyan-
 LabSubmission/blob/master/Lab3/Documentation/mapreduce1.jpeg)
 
@@ -42,8 +43,7 @@ LabSubmission/blob/master/Lab3/Documentation/mapreduce2.jpeg)
 ![](https://github.com/kalyankilaru/CS5560-kalyan-
 LabSubmission/blob/master/Lab3/Documentation/mapreduce3.jpeg)
 
-### TASK 2 : 
-Write a simple spark program to read a dataset and find the W2V Synonyms for the Top TF-IDF Words
+### TASK 2: Write a simple spark program to read a dataset and find the W2V Synonyms for the Top TF-IDF Words
 
 Step 1: Generating the TF-IDF , TF-IDF Lemma and N-gram output to be given as input for word2vec
 Step 2: Word to vector
