@@ -10,7 +10,7 @@
 
 ##### 1)FV1: Data => NLP => TF==> Feature Vector
 
-![](https://github.com/kalyankilaru/CS5560-kalyan-LabSubmission/blob/master/Lab5/Documentation/2.png)
+![](https://github.com/kalyankilaru/CS5560-kalyan-LabSubmission/blob/master/Lab5/Documentation/2.PNG)
 
 #### 2)FV2: Data => NLP => TFIDF => Feature Vector
 
