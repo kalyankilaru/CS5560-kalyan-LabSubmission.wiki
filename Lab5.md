@@ -14,11 +14,11 @@
 
 #### 2)FV2: Data => NLP => TFIDF => Feature Vector
 
-![](https://github.com/kalyankilaru/CS5560-kalyan-LabSubmission/blob/master/Lab5/Documentation/3.png)
+![](https://github.com/kalyankilaru/CS5560-kalyan-LabSubmission/blob/master/Lab5/Documentation/3.PNG)
 
 #### 3)FV3: Data => TFIDF => Feature Vector
 
-![](https://github.com/kalyankilaru/CS5560-kalyan-LabSubmission/blob/master/Lab5/Documentation/4.png)
+![](https://github.com/kalyankilaru/CS5560-kalyan-LabSubmission/blob/master/Lab5/Documentation/4.PNG)
 
 #### d.Conduct and compare the followingClassification Algorithms using different feature vectors (FV1, FV2, FV3)
 
